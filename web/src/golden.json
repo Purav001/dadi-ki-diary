@@ -1,0 +1,141 @@
+{
+  "title": "Dadi's Gajar Ka Halwa",
+  "subtitle": "Captured from video, grounded in what she showed",
+  "groundedCount": 3,
+  "checkpointCount": 3,
+  "steps": [
+    {
+      "n": 1,
+      "instruction": "Grate about a kilo of red winter carrots on the fine side of the grater.",
+      "ingredient": "carrots",
+      "visualCue": "",
+      "isCheckpoint": false,
+      "quote": "pehle gajar ko kaddukas kar lo, laal waali gajar lena sardi ki",
+      "quoteHi": "पहले गाजर को कद्दूकस कर लो, लाल वाली गाजर लेना सर्दी की।",
+      "tStart": 2.1,
+      "tEnd": 11.4,
+      "frameMs": null,
+      "confidence": "high",
+      "grounding": null
+    },
+    {
+      "n": 2,
+      "instruction": "Melt ghee in a heavy kadhai over medium heat, then add the grated carrots.",
+      "ingredient": "ghee",
+      "visualCue": "The ghee should be fully melted and just beginning to shimmer, not smoking.",
+      "isCheckpoint": false,
+      "quote": "kadhai mein thoda sa ghee daalo, phir gajar daal do",
+      "quoteHi": "कड़ाही में थोड़ा सा घी डालो, फिर गाजर डाल दो।",
+      "tStart": 12.0,
+      "tEnd": 20.8,
+      "frameMs": null,
+      "confidence": "medium",
+      "grounding": {
+        "phrase": "thoda sa",
+        "amount": "1 tbsp",
+        "why": "tablespoon over a kadhai 2l",
+        "utensil": "tablespoon",
+        "vessel": "kadhai_2l",
+        "observation": "She lifts a serving spoon of ghee from the tin and tips it into a wide two-litre kadhai."
+      }
+    },
+    {
+      "n": 3,
+      "instruction": "Fry the carrots, stirring often, until they darken and shrink by about half.",
+      "ingredient": "carrots",
+      "visualCue": "The carrots go from bright orange and loose to deep orange and glossy, sitting lower in the pan.",
+      "isCheckpoint": true,
+      "quote": "ab isko bhuno, jab tak aise na dikhe tab tak doodh mat daalna",
+      "quoteHi": "अब इसको भूनो, जब तक ऐसे ना दिखे तब तक दूध मत डालना।",
+      "tStart": 21.5,
+      "tEnd": 38.2,
+      "frameMs": null,
+      "confidence": "high",
+      "grounding": null
+    },
+    {
+      "n": 4,
+      "instruction": "Pour in full-fat milk until it just covers the carrots.",
+      "ingredient": "milk",
+      "visualCue": "Milk should sit level with the top of the carrots, not above them.",
+      "isCheckpoint": true,
+      "quote": "ab doodh daalo, itna ki gajar doob jaye bas",
+      "quoteHi": "अब दूध डालो, इतना कि गाजर डूब जाए बस।",
+      "tStart": 39.0,
+      "tEnd": 47.6,
+      "frameMs": null,
+      "confidence": "high",
+      "grounding": null
+    },
+    {
+      "n": 5,
+      "instruction": "Simmer uncovered, stirring now and then, until the milk has almost completely reduced.",
+      "ingredient": "milk",
+      "visualCue": "Only a thin glaze of milk remains at the bottom; dragging the spoon leaves a clear track.",
+      "isCheckpoint": true,
+      "quote": "dheemi aanch pe pakne do, doodh sukh jaana chahiye",
+      "quoteHi": "धीमी आँच पे पकने दो, दूध सूख जाना चाहिए।",
+      "tStart": 48.3,
+      "tEnd": 61.9,
+      "frameMs": null,
+      "confidence": "high",
+      "grounding": null
+    },
+    {
+      "n": 6,
+      "instruction": "Add sugar and stir; the mixture will loosen again as the sugar melts.",
+      "ingredient": "sugar",
+      "visualCue": "",
+      "isCheckpoint": false,
+      "quote": "ab cheeni daalo, thodi si zyada daal dena bachon ke liye",
+      "quoteHi": "अब चीनी डालो, थोड़ी सी ज़्यादा डाल देना बच्चों के लिए।",
+      "tStart": 62.4,
+      "tEnd": 71.0,
+      "frameMs": null,
+      "confidence": "medium",
+      "grounding": {
+        "phrase": "thodi si",
+        "amount": "~150 ml",
+        "why": "katori over a kadhai 2l",
+        "utensil": "katori",
+        "vessel": "kadhai_2l",
+        "observation": "A steel katori of sugar is tipped in whole; the katori is the standard medium size."
+      }
+    },
+    {
+      "n": 7,
+      "instruction": "Add crushed cardamom and a pinch of saffron, then cook until the halwa pulls away from the sides.",
+      "ingredient": "cardamom",
+      "visualCue": "The halwa holds its shape when pushed to one side and leaves the pan clean.",
+      "isCheckpoint": false,
+      "quote": "elaichi aur ek chutki kesar daal do, bas ho gaya",
+      "quoteHi": "इलायची और एक चुटकी केसर डाल दो, बस हो गया।",
+      "tStart": 71.6,
+      "tEnd": 82.3,
+      "frameMs": null,
+      "confidence": "medium",
+      "grounding": {
+        "phrase": "ek chutki",
+        "amount": "1/4 tsp",
+        "why": "fingers chutki over a kadhai 2l",
+        "utensil": "fingers_chutki",
+        "vessel": "kadhai_2l",
+        "observation": "Saffron is picked up between thumb and two fingers, not a spoon."
+      }
+    },
+    {
+      "n": 8,
+      "instruction": "Finish with fried cashews and almonds and serve warm.",
+      "ingredient": "nuts",
+      "visualCue": "",
+      "isCheckpoint": false,
+      "quote": "upar se kaju badam daal ke garam garam khilao",
+      "quoteHi": "ऊपर से काजू बादाम डाल के गरम गरम खिलाओ।",
+      "tStart": 83.0,
+      "tEnd": 90.5,
+      "frameMs": null,
+      "confidence": "high",
+      "grounding": null
+    }
+  ]
+}

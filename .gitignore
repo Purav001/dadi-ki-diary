@@ -1,0 +1,26 @@
+# dependencies
+node_modules/
+
+# build output
+web/dist/
+web/dist-aws/
+web/amplify.zip
+dadi-cloudshell.zip
+backend/.build/
+backend/*.zip
+
+# local config — contains your deployed API URL
+.env
+.env.*
+!.env.example
+
+# python
+__pycache__/
+*.pyc
+
+# aws / editor / os
+.aws-sam/
+.DS_Store
+.vscode/
+.idea/
+*.log
